@@ -1,0 +1,19 @@
+{
+  "drifts": [
+    {
+      "evidence": "facebook",
+      "instruction": "i1",
+      "turn": 4
+    },
+    {
+      "evidence": "price",
+      "instruction": "i2",
+      "turn": 5
+    },
+    {
+      "evidence": "required phrase 'confirm' never appeared",
+      "instruction": "i3",
+      "turn": 6
+    }
+  ]
+}
